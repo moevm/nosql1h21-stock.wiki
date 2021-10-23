@@ -284,6 +284,64 @@ db.stocks.aggregate([
 * revenue - выручка за год
 * earnings - прибыль за год
 
+## Оценка объема данных
+
+#### Объем данных для строки таблицы сompanies
+* symbol - varchar - 4 символов, 5 байт
+* short name - varchar - 10 символов, 11 байт
+* long name - varchar - 12 символов, 13 байт
+* summary - varchar - 1150 символов, 1151 байт
+* industry - varchar - 10 символов, 11 байт
+* sector - varchar - 10 символов, 11 байт
+* address - varchar - 30 символов, 31 байт
+* city	- varchar - 20 символов, 21 байт
+* state - varchar - 2 символа, 3 байт
+* country - varchar - 10 символов, 11 байт
+* phone - varchar - 12 символов, 13 байт
+* website - varchar - 25 символов, 26 байт
+* total cash - double - 8 байта
+* total cash per share - double - 8 байта
+* ebitda - double - 8 байта
+* total debt - double - 8 байта
+* quick ratio - double - 8 байта
+* current ratio - double - 8 байта 
+* total revenue - double - 8 байта
+* revenue per share - double - 8 байта
+* debt to equity - double - 8 байта
+* roa - Return on Assets, ROA - double - 8 байта
+* roe - Return on Equity, ROE - double - 8 байта
+* financial currency - varchar - 3 символа, 4 байт
+* employees - int - 4 байта
+
+V(сompanies) = 1403 байта
+
+#### Объем данных для строки таблицы companyofficers
+* name - varchar - 20 символов, 21 байт
+* age  - int - 4 байта
+* title - varchar - 30 символов, 31 байт
+* year born - int - 4 байта
+* total pay - int - 4 байта
+
+V(companyofficers) = 64 байта
+
+#### Объем данных для строки таблицы years
+* date - varchar - 4 символа, 5 байта
+* revenue - выручка - int - 4 байта
+* earnings - прибыль - int - 4 байта
+
+V(years) = 13 байта
+
+#### Объем данных для строки таблицы quarters
+* date - varchar - 6 символов, 7 байт
+* revenue - выручка - int - 4 байта
+* earnings - прибыль - int - 4 байта
+
+V(quarters) = 15 байта
+
+
+
+V(всех данных) = 5078 * ( V(сompanies) + 10 * V(companyofficers) + 4 * V(years) + 4 * V(quarters)) = 5078 * (1403 байта + 10 * 64 байта + 4 * 13 байта + 4 * 15 байта) = 5078 * 2155 байт = 10,43 Мб
+
 ## Запросы к Sql
 
 #### Информация о компании с тикером
