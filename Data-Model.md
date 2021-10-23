@@ -45,10 +45,10 @@
 * earnings
 	* yearly - массив данных доходов за последние 4 года
 		* date - указанный год
-		* revenue - выручка
-		* earnings - прибыль
-	* quarterly
+		* revenue - выручка за год
+		* earnings - прибыль за год
+	* quarterly - массив данных доходов за последние 4 года
 		* date - указанный год и квартал
-		* revenue - выручка
-		* earnings - прибыль
+		* revenue - выручка за квартал
+		* earnings - прибыль за квартал
 	* financial currency - валюта в которой указаны доходы
