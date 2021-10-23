@@ -16,40 +16,9 @@
 * staff - документ хранящий информацию о сотрудниках компании
 	* employees - количество сотрудников в компании
 	* companyofficers - массив 
-
-		companyofficers
-		name
-		age
-		title
-		year born
-		total pay
-
-locate
-	address
-	city	
-	state
-
-contacts
-	phone
-	website
-
-financial data
-	total cash
-	total cash per share
-	ebitda
-	total debt
-	quick ratio
-	current ratio
-	total revenue
-	revenue per share
-	debt to equity
-	roa
-	roe
-
-earnings
-	yearly
-		date
-		revenue
-		earnings
-	quarterly
-	financial currency
+		* companyofficers
+		* name
+		* age
+		* title
+		* year born
+		* total pay
