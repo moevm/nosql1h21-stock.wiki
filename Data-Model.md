@@ -13,12 +13,42 @@
 * summary - описание компании
 * industry - индустрия, к которой относится компания
 * sector - сектор (подкатегория для индустрии), к которой относится компания
-* staff - документ хранящий информацию о сотрудниках компании
+* staff - объект хранящий информацию о сотрудниках компании
 	* employees - количество сотрудников в компании
-	* companyofficers - массив 
-		* companyofficers
-			* name
-			* age
-			* title
-			* year born
-			* total pay
+	* companyofficers - массив объектов companyofficer
+		* companyofficer - руководитель компании (топ-менеджер)
+			* name - имя 
+			* age  - возраст
+			* title - должность
+			* year born - год рождения
+			* total pay - зароботная плата
+* locate - объект хранящий информацию о месте расположении компании
+	* address - адрес
+	* city	- город
+	* state - штат или регион
+	* country - страна
+* contacts - объект хранящий информацию о контактах компании
+	* phone - телефон компании
+	* website - ссылка на сайт компании
+* financial data - объект хранящий информацию о финансовых данных компании
+	* total cash - общая сумма денежных средств на счетах компании
+	* total cash per share - общая сумма денежных средств на акцию
+	* ebitda - EBITDA (Earnings before interest, taxes, depreciation and amortization)
+	* total debt - совокупный долг компании 
+	* quick ratio -коэффициент быстрой ликвидности 
+	* current ratio - коэффициент текущей ликвидности
+	* total revenue - общий доход
+	* revenue per share- общий доход на акцию
+	* debt to equity - мультипликатор D/E (Debt to Equity ratio) 
+	* roa - Return on Assets, ROA - рентабельность активов
+	* roe - Return on Equity, ROE - рентабельность собственного капитала
+* earnings
+	* yearly - массив данных доходов за последние 4 года
+		* date - указнный год
+		* revenue - выручка
+		* earnings - прибыль
+	* quarterly
+		* date - указнный год и квартал
+		* revenue - выручка
+		* earnings - прибыль
+	* financial currency - валюта в которой указаны доходы
