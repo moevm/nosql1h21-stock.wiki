@@ -85,17 +85,17 @@ V(locate) = 52 байта
 V(contacts) = 27 байт
 
 #### Объем для одного объекта financial data
-* total cash - int - 8 байта
-* total cash per share - int - 8 байта
-* ebitda - int - 8 байта
-* total debt - int - 8 байта
-* quick ratio - int - 8 байта
-* current ratio - int - 8 байта 
-* total revenue - int - 8 байта
-* revenue per share - int - 8 байта
-* debt to equity - int - 8 байта
-* roa - Return on Assets, ROA - int - 8 байта
-* roe - Return on Equity, ROE - int - 8 байта
+* total cash - double - 8 байта
+* total cash per share - double - 8 байта
+* ebitda - double - 8 байта
+* total debt - double - 8 байта
+* quick ratio - double - 8 байта
+* current ratio - double - 8 байта 
+* total revenue - double - 8 байта
+* revenue per share - double - 8 байта
+* debt to equity - double - 8 байта
+* roa - Return on Assets, ROA - double - 8 байта
+* roe - Return on Equity, ROE - double - 8 байта
 * financial currency - string - 3 символа, 3 байт
 
 V(financial data) = 47 байт
