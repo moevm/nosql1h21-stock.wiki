@@ -295,7 +295,7 @@ db.stocks.aggregate([
 * symbol - varchar - 4 символов, 5 байт
 * short name - varchar - 10 символов, 11 байт
 * long name - varchar - 12 символов, 13 байт
-* summary - varchar - 1150 символов, 1151 байт
+* summary - varchar - 1150 символов, 1154 байт
 * industry - varchar - 10 символов, 11 байт
 * sector - varchar - 10 символов, 11 байт
 * address - varchar - 30 символов, 31 байт
@@ -318,7 +318,7 @@ db.stocks.aggregate([
 * financial currency - varchar - 3 символа, 4 байт
 * employees - int - 4 байта
 
-V(сompanies) = 1403 байта
+V(сompanies) = 1406 байта
 
 #### Объем данных для строки таблицы companyofficers
 * name - varchar - 20 символов, 21 байт
@@ -345,7 +345,7 @@ V(quarters) = 15 байта
 
 
 
-V(всех данных) = 5078 * ( V(сompanies) + 10 * V(companyofficers) + 4 * V(years) + 4 * V(quarters)) = 5078 * (1403 байта + 10 * 64 байта + 4 * 13 байта + 4 * 15 байта) = 5078 * 2155 байт = 10,43 Мб
+V(всех данных) = 5078 * ( V(сompanies) + 10 * V(companyofficers) + 4 * V(years) + 4 * V(quarters)) = 5078 * (1406 байта + 10 * 64 байта + 4 * 13 байта + 4 * 15 байта) = 5078 * 2158 байт = 10,45 Мб
 
 Избыточность модели низка, повторяющиеся значительные по объему фрагменты данных найти не удается.
 
