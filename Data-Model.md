@@ -85,17 +85,17 @@ V(locate) = 52 байта
 V(contacts) = 27 байт
 
 #### Объем для одного объекта financial data
-* total cash - int - 4 байта
-* total cash per share - int - 4 байта
-* ebitda - int - 4 байта
-* total debt - int - 4 байта
-* quick ratio - int - 4 байта
-* current ratio - int - 4 байта 
-* total revenue - int - 4 байта
-* revenue per share - int - 4 байта
-* debt to equity - int - 4 байта
-* roa - Return on Assets, ROA - int - 4 байта
-* roe - Return on Equity, ROE - int - 4 байта
+* total cash - int - 8 байта
+* total cash per share - int - 8 байта
+* ebitda - int - 8 байта
+* total debt - int - 8 байта
+* quick ratio - int - 8 байта
+* current ratio - int - 8 байта 
+* total revenue - int - 8 байта
+* revenue per share - int - 8 байта
+* debt to equity - int - 8 байта
+* roa - Return on Assets, ROA - int - 8 байта
+* roe - Return on Equity, ROE - int - 8 байта
 * financial currency - string - 3 символа, 3 байт
 
 V(financial data) = 47 байт
@@ -131,12 +131,12 @@ V(earnings) = 263 байта
 * staff - Object - V(staff) = 624 байта
 * locate - Object - V(locate) = 52 байта
 * contacts - Object - V(contacts) = 27 байт
-* financial - Object - dataV(financial data) = 47 байт
+* financial - Object - dataV(financial data) = 91 байт
 * earnings - Object - V(earnings) = 263 байта
 
-V(объект коллекции сompanies) = 2221 байт
+V(объект коллекции сompanies) = 2265 байт
 
-V(объём данных в коллекции сompanies) = 5078 * V(объект коллекции сompanies) = 5078 * 2221 байт = 10,75 Мб.
+V(объём данных в коллекции сompanies) = 5078 * V(объект коллекции сompanies) = 5078 * 2265 байт = 10,96 Мб.
 
 Объем коллекции stocks = 15.4MB. Эта величина почти в 1.5 раза больше чем объем данных, что можно объяснить тем что mongo хранить различные служебные данные в том числе ключи объектов (в BSON).
 
