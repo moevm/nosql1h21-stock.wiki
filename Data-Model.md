@@ -17,8 +17,8 @@
 	* employees - количество сотрудников в компании
 	* companyofficers - массив 
 		* companyofficers
-		* name
-		* age
-		* title
-		* year born
-		* total pay
+			* name
+			* age
+			* title
+			* year born
+			* total pay
