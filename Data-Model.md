@@ -98,7 +98,7 @@ V(contacts) = 27 байт
 * roe - Return on Equity, ROE - double - 8 байта
 * financial currency - string - 3 символа, 3 байт
 
-V(financial data) = 47 байт
+V(financial data) = 91 байт
 
 #### Объем для одного объекта year
 * date - string - 4 символа, 4 байта
