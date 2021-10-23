@@ -55,35 +55,35 @@
 ## Запросы к NoSql
 
 #### Информация о компании с тикером
-```
+```js
 db.stocks.find({"symbol": "AAPL"})
 ```
 В данном запросе получалась информация о компании с тикером AAPL.
 
 #### Получение списка стран
-```
+```js
 db.stocks.distinct("locate.country")
 ```
 #### Получение секторов
-```
+```js
 db.stocks.distinct("sector")
 ```
 #### Получение индустрий в секторе
-```
+```js
 db.stocks.distinct("industry", {"sector": "Healthcare"})
 ```
 В данном запросе получался список индустрей в секторе Healthcare.
 
 #### Подсчет по заданному критерию
 Критерием может быть sector, industry или locate.country
-```
+```js
 db.stocks.aggregate([{$group: {_id: "$sector", amount: {$sum: 1}}}, {$sort: {amount: -1}}])
 ```
 В данном запросе считалось количество компаний в каждом из секторов.
 
 #### Поиск с фильтрацией
 Возвращается краткая характеристика компании.
-```
+```js
 db.stocks.find(
   {
     "locate.country": {$in: ["United States", "Russia"]},
@@ -112,7 +112,7 @@ db.stocks.find(
 * тикер или название компании содержит "pharm"
 
 #### Поиск с фильтрацией с pagination
-```
+```js
 db.stocks.aggregate([
   {
     $match: {
