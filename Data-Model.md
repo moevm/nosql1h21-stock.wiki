@@ -61,11 +61,13 @@
 * title - string - 30 символов, 30 байт
 * year born - int - 4 байта
 * total pay - int - 4 байта
+
 V(companyofficer) = 62 байта
 
 Найдем объем для одного объекта staff
 * employees - int - 4 байта
 * companyofficers - массив (приблизительно 10 объектов), 10 * V(companyofficer) = 620 байт
+
 V(staff) = 624 байта
 
 Найдем объем для одного объекта locate
@@ -73,11 +75,13 @@ V(staff) = 624 байта
 * city	- string - 20 символов, 20 байт
 * state - string - 2 символа, 2 байт
 * country - string - 10 символов, 10 байт
+
 V(locate) = 52 байта
 
 Найдем объем для одного объекта contacts
 * phone - string - 12 символов, 12 байт
 * website - string - 25 символов, 25 байт
+
 V(contacts) = 27 байт
 
 Найдем объем для одного объекта financial data
@@ -93,6 +97,7 @@ V(contacts) = 27 байт
 * roa - Return on Assets, ROA - int - 4 байта
 * roe - Return on Equity, ROE - int - 4 байта
 * financial currency - string - 3 символа, 3 байт
+
 V(financial data) = 47 байт
 
 Найдем объем для одного объекта year
@@ -105,12 +110,14 @@ V(year) = 12 байт
 * date - string - 6 символов, 6 байт
 * revenue - выручка - int - 4 байта
 * earnings - прибыль - int - 4 байта
+
 V(quarter) = 14 байт
 
 Найдем объем для одного объекта earnings
 * yearly - массив (4 объекта), 10 * V(year) = 120 байт
 * quarterly- массив (4 объекта), 10 * V(quarter) = 140 байт
 * financial currency - string - 3 символа, 3 байт
+
 V(earnings) = 263 байта
 
 Найдем объем для одного объекта коллекции сompanies
@@ -126,6 +133,7 @@ V(earnings) = 263 байта
 * contacts - Object - V(contacts) = 27 байт
 * financial - Object - dataV(financial data) = 47 байт
 * earnings - Object - V(earnings) = 263 байта
+
 V(объект коллекции сompanies) = 2221 байт
 
 V(объём данных в коллекции сompanies) = 5078 * V(объект коллекции сompanies) = 5078 * 2221 байт = 10,75 Мб.
