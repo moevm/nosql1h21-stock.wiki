@@ -333,7 +333,7 @@ SELECT symbol, "short name", industry, sector, country FROM companies WHERE
 #### Поиск с фильтрацией с pagination
 ```sql
 WITH finded AS (
-  SELECT symbol, "short name", industry, sector, country FROM companies WHERE
+  SELECT * FROM companies WHERE
     country IN ('United States', 'Russia') AND
     sector = 'Healthcare' AND industry = 'Biotechnology' AND
     (symbol ILIKE '%' || 'pharm' || '%' OR "long name" ILIKE '%' || 'pharm' || '%')
