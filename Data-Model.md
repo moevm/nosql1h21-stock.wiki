@@ -283,3 +283,65 @@ db.stocks.aggregate([
 * date - указанный год
 * revenue - выручка за год
 * earnings - прибыль за год
+
+## Запросы к Sql
+
+#### Информация о компании с тикером
+```sql
+SELECT * FROM companies WHERE symbol = 'AAPL';
+SELECT * FROM years WHERE symbol = 'AAPL';
+SELECT * FROM quarter WHERE symbol = 'AAPL';
+SELECT * FROM company_officers WHERE symbol = 'AAPL';
+```
+В данном запросе получалась информация о компании с тикером AAPL.
+
+#### Получение списка стран
+```sql
+SELECT DISTINCT country FROM companies;
+```
+#### Получение секторов
+```sql
+SELECT DISTINCT sector FROM companies;
+```
+#### Получение индустрий в секторе
+```sql
+SELECT DISTINCT industry FROM companies WHERE sector = 'Healthcare';
+```
+В данном запросе получался список индустрий в секторе Healthcare.
+
+#### Подсчет по заданному критерию
+Критерием может быть sector, industry или locate.country
+```sql
+SELECT sector, COUNT(*) amount FROM companies GROUP BY sector ORDER BY amount DESC;
+```
+В данном запросе считалось количество компаний в каждом из секторов.
+
+#### Поиск с фильтрацией
+Возвращается краткая характеристика компании.
+```sql
+SELECT symbol, "short name", industry, sector, country FROM companies WHERE
+  country IN ('United States', 'Russia') AND
+  sector = 'Healthcare' AND industry = 'Biotechnology' AND
+  (symbol ILIKE '%' || 'pharm' || '%' OR "long name" ILIKE '%' || 'pharm' || '%');
+```
+В данном запросе искались компании со следующими характеристиками:
+* страна United States или Russia
+* сектор Healthcare
+* индустрия Biotechnology
+* тикер или название компании содержит "pharm"
+
+#### Поиск с фильтрацией с pagination
+```sql
+WITH finded AS (
+  SELECT symbol, "short name", industry, sector, country FROM companies WHERE
+    country IN ('United States', 'Russia') AND
+    sector = 'Healthcare' AND industry = 'Biotechnology' AND
+    (symbol ILIKE '%' || 'pharm' || '%' OR "long name" ILIKE '%' || 'pharm' || '%')
+)
+SELECT *, COUNT(*) totalStocks FROM finded GROUP BY GROUPING SETS ((symbol), ())
+LIMIT 10 OFFSET 20;
+```
+Похож на предыдущий запрос, однако возвращается
+* вся информация о компании
+* только одна страница результата
+
