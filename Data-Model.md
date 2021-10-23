@@ -236,3 +236,50 @@ db.stocks.aggregate([
 
 ## Модель данных SQL
 ![](https://github.com/moevm/nosql1h21-stock/blob/main/diagrams/er%20diagram/sql-er-diargramm.png)
+
+БД содержит 4 таблицы "сompanies", "company_officiers", "years", "quarters"
+
+Таблица **сompanies** содержит информацию о компании
+* _id - уникальный идентификатор документа в коллекции
+* symbol - тикер акции компании на бирже
+* short name - краткое название компании
+* long name - полное название компании
+* summary - описание компании
+* industry - индустрия, к которой относится компания
+* sector - сектор (подкатегория для индустрии), к которой относится компания
+* address - адрес
+* city	- город
+* state - штат или регион
+* country - страна
+* phone - телефон компании
+* website - ссылка на сайт компании
+* total cash - общая сумма денежных средств на счетах компании
+* total cash per share - общая сумма денежных средств на акцию
+* ebitda - EBITDA (Earnings before interest, taxes, depreciation and amortization)
+* total debt - совокупный долг компании 
+* quick ratio -коэффициент быстрой ликвидности 
+* current ratio - коэффициент текущей ликвидности
+* total revenue - общий доход
+* revenue per share- общий доход на акцию
+* debt to equity - мультипликатор D/E (Debt to Equity ratio) 
+* roa - Return on Assets, ROA - рентабельность активов
+* roe - Return on Equity, ROE - рентабельность собственного капитала
+* employees - количество сотрудников в компании
+* financial currency - валюта в которой указаны доходы
+
+Таблица **company_officers** содержит информацию о топ-менеджерах компании
+* name - имя 
+* age  - возраст
+* title - должность
+* year born - год рождения
+* total pay - заработная плата за год
+
+Таблица **years** содержит по доходам компании за прошлые года 
+* date - указанный год
+* revenue - выручка за год
+* earnings - прибыль за год
+
+Таблица **quarters** содержит по доходам компании за прошлые кварталы 
+* date - указанный год
+* revenue - выручка за год
+* earnings - прибыль за год
