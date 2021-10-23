@@ -233,3 +233,6 @@ db.stocks.aggregate([
 Похож на предыдущий запрос, однако возвращается
 * вся информация о компании
 * только одна страница результата
+
+## Модель данных SQL
+![](https://github.com/moevm/nosql1h21-stock/blob/main/diagrams/er%20diagram/sql-er-diargramm.png)
