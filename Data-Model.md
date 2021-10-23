@@ -310,7 +310,7 @@ SELECT DISTINCT industry FROM companies WHERE sector = 'Healthcare';
 В данном запросе получался список индустрий в секторе Healthcare.
 
 #### Подсчет по заданному критерию
-Критерием может быть sector, industry или locate.country
+Критерием может быть sector, industry или country.
 ```sql
 SELECT sector, COUNT(*) amount FROM companies GROUP BY sector ORDER BY amount DESC;
 ```
