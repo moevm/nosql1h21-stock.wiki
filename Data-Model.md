@@ -293,7 +293,7 @@ SELECT * FROM years WHERE symbol = 'AAPL';
 SELECT * FROM quarter WHERE symbol = 'AAPL';
 SELECT * FROM company_officers WHERE symbol = 'AAPL';
 ```
-В данном запросе получалась информация о компании с тикером AAPL.
+В данных 4-х запросах получалась информация о компании с тикером AAPL.
 
 #### Получение списка стран
 ```sql
